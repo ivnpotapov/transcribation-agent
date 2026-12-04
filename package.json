@@ -1,0 +1,9 @@
+{
+  "name": "parakeet-ts-root",
+  "private": true,
+  "scripts": {
+    "start": "yarn --cwd app start",
+    "build": "yarn --cwd app build",
+    "typecheck": "yarn --cwd app typecheck"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "parakeet-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Recursively convert input/ into markdown under output/ (TypeScript port of parakeet-script)",
+  "scripts": {
+    "start": "tsx src/transcription.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@opendocsg/pdf2md": "^0.3.6",
+    "mammoth": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
